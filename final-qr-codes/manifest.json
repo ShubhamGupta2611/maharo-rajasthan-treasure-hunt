@@ -1,65 +1,65 @@
 {
-  "baseUrl": "http://localhost:5173",
-  "generatedAt": "2026-12-05T13:19:10.664Z",
+  "baseUrl": "https://maharo-rajasthan-treasure-hunt.vercel.app",
+  "generatedAt": "2026-12-05T16:55:55.942Z",
   "qrCodes": [
     {
       "clue": 1,
       "label": "CLUE 01",
-      "url": "http://localhost:5173/clue/1",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/1",
       "file": "clue-01.png"
     },
     {
       "clue": 2,
       "label": "CLUE 02",
-      "url": "http://localhost:5173/clue/2",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/2",
       "file": "clue-02.png"
     },
     {
       "clue": 3,
       "label": "CLUE 03",
-      "url": "http://localhost:5173/clue/3",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/3",
       "file": "clue-03.png"
     },
     {
       "clue": 4,
       "label": "CLUE 04",
-      "url": "http://localhost:5173/clue/4",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/4",
       "file": "clue-04.png"
     },
     {
       "clue": 5,
       "label": "CLUE 05",
-      "url": "http://localhost:5173/clue/5",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/5",
       "file": "clue-05.png"
     },
     {
       "clue": 6,
       "label": "CLUE 06",
-      "url": "http://localhost:5173/clue/6",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/6",
       "file": "clue-06.png"
     },
     {
       "clue": 7,
       "label": "CLUE 07",
-      "url": "http://localhost:5173/clue/7",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/7",
       "file": "clue-07.png"
     },
     {
       "clue": 8,
       "label": "CLUE 08",
-      "url": "http://localhost:5173/clue/8",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/8",
       "file": "clue-08.png"
     },
     {
       "clue": 9,
       "label": "CLUE 09",
-      "url": "http://localhost:5173/clue/9",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/9",
       "file": "clue-09.png"
     },
     {
       "clue": 10,
       "label": "CLUE 10",
-      "url": "http://localhost:5173/clue/10",
+      "url": "https://maharo-rajasthan-treasure-hunt.vercel.app/clue/10",
       "file": "clue-10.png"
     }
   ]
