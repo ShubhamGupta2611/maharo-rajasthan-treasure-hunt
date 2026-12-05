@@ -1,0 +1,22 @@
+{
+  "name": "maharo-rajasthan-treasure-hunt",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prepare-static-routes.mjs",
+    "preview": "vite preview --port 4173",
+    "generate-qr": "node scripts/generate-qr.mjs",
+    "generate-final-qr": "node scripts/generate-qr.mjs --out-dir=final-qr-codes"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "qrcode": "^1.5.4",
+    "vite": "^6.2.0"
+  }
+}
