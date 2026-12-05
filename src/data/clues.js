@@ -5,7 +5,7 @@
  * Replace each placeholder string below with the actual clue text
  * for locations 1 through 10.
  */
-export const CLUES = {
+export const CLUES = { 
   1: `🎅 EMERGENCY MEETING! The Imposter Elf left a message and vanished.
 
 I wear a smile but never speak. I curve like a sleigh track yet never move. I have no steps and no stage, so if you see rows of seats facing a performance, you're at the Imposter's decoy. Walk away.
