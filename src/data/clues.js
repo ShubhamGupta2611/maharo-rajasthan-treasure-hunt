@@ -70,7 +70,7 @@ Look for the locked grey cabinet with slats like a vent. (Don't touch the lockâ€
 Look past the short stone border next to it until you spot a lone table.
 Check underneath the brick sitting on top of that table to claim your next clue.`,
   9: 'ABC',
-  10: 'XYZ',
+  10: 'XYZ',};
 
 export const TOTAL_CLUES = 10;
 
