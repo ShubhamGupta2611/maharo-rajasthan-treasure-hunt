@@ -6,9 +6,8 @@
  * for locations 1 through 10.
  */
 export const CLUES = { 
-  1: `The Ridge
-
-🎄 EMERGENCY MEETING #2! The Imposter scrambled the next location. Decode it with Santa's list, but there's a catch: the Imposter added 1 to every letter's number.
+  1: `
+🎄 EMERGENCY MEETING ! The Imposter scrambled the next location. Decode it with Santa's list, but there's a catch: the Imposter added 1 to every letter's number.
 
 19 - 16 - 4 - 12
 
@@ -61,7 +60,7 @@ I wear a smile but never speak. I curve like a sleigh track yet never move. I ha
 My seats are not benches. They're round cylinders, like crewmate visors set into stone, and only a few of them are worth your time.
 Look for my neighbours: a neat hedge dotted with tiny white stars that bloom with no snow in sight, and a spiky, many-armed tree that looks like fireworks frozen in place.
 Most cylinders hold only "SUS" and "Trust no one." The one you want sits beside the tree with the long, drooping leaves. 🎄`,
-  8: ` EMERGENCY MEETING #3! The Imposter is hiding in plain sight, and it has a solid alibi.
+  8: ` EMERGENCY MEETING! The Imposter is hiding in plain sight, and it has a solid alibi.
 Decode the location. The Imposter flipped the alphabet (A=26, B=25, C=24\dots):
 24 - 12 - 6 - 9 - 7
 Find the hiding spot.
