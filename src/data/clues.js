@@ -89,3 +89,17 @@ Find where the countdown continues till dawn.`,
 };
 
 export const TOTAL_CLUES = 10;
+
+export const CLUE_TOKENS = {
+  1: 'mzbvy1cjpy29',
+  2: 'yeytncem4oa7',
+  3: '1hviuwxzabek',
+  4: '9485gvci9oom',
+  5: 'kni38pfu8vvx',
+  6: '05ufbfeemegw',
+  7: '1grqq5paxd8a',
+  8: '86u6urx5a2s4',
+  9: 'h7be4ofibg67',
+  10: 'k4nd1g0jso2q',
+};
+

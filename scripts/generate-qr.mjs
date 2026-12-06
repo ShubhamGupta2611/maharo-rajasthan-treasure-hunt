@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
 import { BASE_URL as CONFIG_BASE_URL } from '../qr.config.js';
-import { TOTAL_CLUES } from '../src/data/clues.js';
+import { CLUE_TOKENS, TOTAL_CLUES } from '../src/data/clues.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, '..');
@@ -27,7 +27,7 @@ function resolveBaseUrl() {
     new URL(trimmed);
   } catch {
     throw new Error(
-      `Invalid BASE_URL "${rawUrl}". Provide a full URL such as https://your-site.pages.dev`
+      `Invalid BASE_URL "${rawUrl}". Provide a full URL such as https://maharo-rajasthan-treasure-hunt.vercel.app`
     );
   }
   return trimmed;
@@ -40,8 +40,12 @@ async function generateAllQrCodes() {
   const manifest = [];
 
   for (let clueNumber = 1; clueNumber <= TOTAL_CLUES; clueNumber += 1) {
+    const token = CLUE_TOKENS[clueNumber];
+    if (!token) {
+      throw new Error(`Missing token for clue ${clueNumber}`);
+    }
     const padded = String(clueNumber).padStart(2, '0');
-    const targetUrl = `${baseUrl}/clue/${clueNumber}`;
+    const targetUrl = `${baseUrl}/clue/${token}`;
     const pngFilename = `clue-${padded}.png`;
     const pngPath = path.join(outputDir, pngFilename);
 
@@ -59,6 +63,7 @@ async function generateAllQrCodes() {
     manifest.push({
       clue: clueNumber,
       label: `CLUE ${padded}`,
+      token,
       url: targetUrl,
       file: pngFilename,
     });
